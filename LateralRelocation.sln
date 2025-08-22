@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LateralRelocation", "LateralRelocation.csproj", "{D317A40C-98AD-463A-82E4-88CD20617748}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D317A40C-98AD-463A-82E4-88CD20617748}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D317A40C-98AD-463A-82E4-88CD20617748}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D317A40C-98AD-463A-82E4-88CD20617748}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D317A40C-98AD-463A-82E4-88CD20617748}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {480B6F6F-97C3-4AFF-93AC-244FD4FFB2A5}
+	EndGlobalSection
+EndGlobal

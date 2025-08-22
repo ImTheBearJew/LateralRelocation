@@ -1,0 +1,50 @@
+﻿<ArcGIS defaultAssembly="LateralRelocation.dll"
+        defaultNamespace="LateralRelocation"
+        xmlns="http://schemas.esri.com/DADF/Registry"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://schemas.esri.com/DADF/Registry file:///C:/Program%20Files/ArcGIS/Pro/bin/ArcGIS.Desktop.Framework.xsd">
+
+	<AddInInfo id="{12345678-1234-1234-1234-123456789012}" version="1.0" desktopVersion="3.5.0">
+		<Name>Lateral Relocation Tool</Name>
+		<Description>Reposition lateral pipes along main lines</Description>
+		<Image>Images\AddinDesktop32.png</Image>
+		<Author>Your Name</Author>
+		<Company>Your Company</Company>
+		<Date>8/19/2025</Date>
+	</AddInInfo>
+
+	<modules>
+		<insertModule id="LateralRelocation_Module" className="Module1" autoLoad="false" caption="Lateral Relocation">
+			<controls>
+				<button id="LateralRelocation_DockPane_ShowButton"
+						caption="Lateral Tool"
+						className="LateralToolDockPane_ShowButton"
+						loadOnClick="true"
+						keytip="LT"
+						smallImage="Images\GenericButtonPurple16.png"
+						largeImage="Images\GenericButtonPurple32.png">
+					<tooltip>Show Lateral Relocation Tool</tooltip>
+				</button>
+			</controls>
+			<dockPanes>
+				<dockPane id="LateralRelocation_LateralToolDockPane"
+						  caption="Lateral Relocation"
+						  className="LateralToolDockPaneViewModel"
+						  dock="group"
+						  dockWith="esri_core_projectDockPane">
+					<content className="LateralToolDockPaneView" />
+				</dockPane>
+			</dockPanes>
+			<tabs>
+				<tab id="LateralRelocation_Tab" caption="Lateral Tools" keytip="LX">
+					<group refID="LateralRelocation_Group1"/>
+				</tab>
+			</tabs>
+			<groups>
+				<group id="LateralRelocation_Group1" caption="Pipe Tools" keytip="PT">
+					<button refID="LateralRelocation_DockPane_ShowButton"/>
+				</group>
+			</groups>
+		</insertModule>
+	</modules>
+</ArcGIS>
